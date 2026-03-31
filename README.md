@@ -16,30 +16,6 @@ A comprehensive **Airline Management System** built using **Java Swing**, **MySQ
 
 ---
 
-### ✈️ Book Flight
-![Book Flight](screenshots/Booking%20Page.png)
-
----
-
-### 🎫 Boarding Pass Generator
-![Boarding Pass](screenshots/Boarding%20Pass%20Generator.png)
-
----
-
-### ❌ Ticket Cancellation
-![Cancellation](screenshots/Cancellation.png)
-
----
-
-### 📄 Journey / PNR Details
-![PNR Details](screenshots/Fetch%20Details.png)
-
----
-
-### 🛫 Available Flights
-![Flights](screenshots/Flights.png)
-
-
 ##  Table of Contents
 - [Features](#-features)
 - [Technology Stack](#-technology-stack)
