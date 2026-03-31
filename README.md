@@ -2,17 +2,6 @@
 
 A comprehensive **Airline Management System** built using **Java Swing**, **MySQL**, and **JDBC**. This desktop application provides a complete solution for managing airline operations including flight management, customer records, ticket booking, cancellations, and boarding pass generation.
 
----
-
-## 📸 Screenshots
-
-### 🏠 Home Dashboard
-![Home Dashboard](screenshots/Home.png)
-
----
-
-### ➕ Add Customer Details
-![Add Customer](screenshots/Add%20Customer.png)
 
 ---
 
